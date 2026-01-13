@@ -1,0 +1,28 @@
+{
+  "name": "uidev-lab20-tastybaev",
+  "version": "1.0.0",
+  "description": "Последний коммит и пул реквест должен быть оформлен до ???",
+  "main": "script.js",
+  "scripts": {
+    "scss": "sass --watch scss:css",
+    "serve": "live-server ./",
+    "dev": "concurrently \"npm run scss\" \"npm run serve\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/31ISR/uidev-lab20-tastybaev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/31ISR/uidev-lab20-tastybaev/issues"
+  },
+  "homepage": "https://github.com/31ISR/uidev-lab20-tastybaev#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "live-server": "^1.2.2",
+    "sass": "^1.97.2"
+  }
+}
